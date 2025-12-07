@@ -1,0 +1,14 @@
+com\soa\project\services\interfaces\IProductStatisticsService.class
+com\soa\project\entities\Product.class
+com\soa\project\dto\OutOfStockProductDTO.class
+com\soa\project\ProjectApplication.class
+com\soa\project\dto\ProductStatDTO.class
+com\soa\project\entities\InvoiceLine.class
+com\soa\project\entities\Category.class
+com\soa\project\repository\ProductRepository.class
+com\soa\project\metier\impl\ProductStatisticsMetierImpl.class
+com\soa\project\metier\interfaces\IProductStatisticsMetier.class
+com\soa\project\entities\Currency.class
+com\soa\project\services\impl\ProductStatisticsServiceImpl.class
+com\soa\project\entities\Client.class
+com\soa\project\entities\Invoice.class

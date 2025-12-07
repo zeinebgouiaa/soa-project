@@ -1,0 +1,14 @@
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\dto\OutOfStockProductDTO.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\services\impl\ProductStatisticsServiceImpl.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\services\interfaces\IProductStatisticsService.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\metier\interfaces\IProductStatisticsMetier.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\dto\ProductStatDTO.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\entities\Client.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\entities\Currency.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\repository\ProductRepository.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\entities\Category.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\metier\impl\ProductStatisticsMetierImpl.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\entities\InvoiceLine.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\ProjectApplication.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\entities\Invoice.java
+C:\SOA-project\soa-backend\src\main\java\com\soa\project\entities\Product.java
